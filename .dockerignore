@@ -1,0 +1,13 @@
+.git
+.github
+build
+cbuild
+*.pid
+*_fifo
+log/*
+!log/.gitkeep
+doc
+sql-files/tools
+.vscode
+.idea
+*.md
